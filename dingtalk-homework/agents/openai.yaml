@@ -1,4 +1,0 @@
-interface:
-  display_name: "钉钉作业清单"
-  short_description: "将钉钉三年级5班作业单列，合并二（6）班和春笋语文群作业，附群聊原图"
-  default_prompt: "用 $dingtalk-homework 整理今天的两份作业清单，附上对应的群聊原图。"
